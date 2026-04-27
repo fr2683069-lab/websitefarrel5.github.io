@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="#">Home</a>
+    <a href="#info">Info</a>
+    <a href="#acara">Acara</a>
+    <a href="#story">Story</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#rsvp">RSVP</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay">
+        <h3>Kepada Bapak/Ibu/Saudara/i</h3>
+        <h1>Farrel & Aisyah</h1>
+        <p>Akan melangsungkan pernikahan</p>
+
+        <div class="countdown">
+            <div class="box"><span id="hari">0</span><small>Hari</small></div>
+            <div class="box"><span id="jam">0</span><small>Jam</small></div>
+            <div class="box"><span id="menit">0</span><small>Menit</small></div>
+            <div class="box"><span id="detik">0</span><small>Detik</small></div>
+        </div>
+
+        <button onclick="buka()">Buka Undangan</button>
+        <br><br>
+        <button onclick="toggleMusic()">🔊 Musik</button>
+    </div>
+</section>
+
+<!-- HERO -->
+<section id="hero">
+<div class="hero-text">
+<h4>The Wedding Of</h4>
+<h1>Farrel & Pasangan</h1>
+<p>12 Desember 2026</p>
+
+<a href="#home" class="btn btn-light">
+Buka Undangan
+</a>
+
+</div>
+</section>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light sticky-top">
+<div class="container">
+
+<a class="navbar-brand">Wedding</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#info">Info</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#gallery">Gallery</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#rsvp">RSVP</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+<div class="container text-center">
+
+<h2>Assalamualaikum</h2>
+
+<p>
+Dengan memohon rahmat dan ridho Allah SWT
+kami bermaksud menyelenggarakan pernikahan kami
+</p>
+
+<h3>Farrel</h3>
+<p>Putra dari Bapak ... & Ibu ...</p>
+
+<h3>Pasangan</h3>
+<p>Putri dari Bapak ... & Ibu ...</p>
+
+</div>
+</section>
+
+<!-- INFO ACARA -->
+<section id="info">
+<div class="container text-center">
+
+<h2>Informasi Acara</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+<div class="card">
+
+<div class="card-body">
+
+<h4>Akad Nikah</h4>
+<p>
+Sabtu, 12 Desember 2026<br>
+08.00 WIB
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card">
+
+<div class="card-body">
+
+<h4>Resepsi</h4>
+<p>
+Sabtu, 12 Desember 2026<br>
+10.00 WIB
+</p>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<div class="container text-center">
+
+<h2>Gallery</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<img src="img/1.jpg" class="img-fluid">
+</div>
+
+<div class="col-md-4">
+<img src="img/2.jpg" class="img-fluid">
+</div>
+
+<div class="col-md-4">
+<img src="img/3.jpg" class="img-fluid">
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- RSVP -->
+<section id="rsvp">
+<div class="container text-center">
+
+<h2>Konfirmasi Kehadiran</h2>
+
+<form>
+
+<input type="text" placeholder="Nama" class="form-control mb-3">
+
+<select class="form-control mb-3">
+<option>Hadir</option>
+<option>Tidak Hadir</option>
+</select>
+
+<button class="btn btn-primary">
+Kirim
+</button>
+
+</form>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html  
+
+<!-- INFO -->
+<section class="section" id="info">
+    <div class="card">
+        <h2>Mempelai</h2>
+        <p><b>Farrel Ramadhan</b></p>
+        <p>Putra dari Bapak XXX & Ibu XXX</p>
+        <br>
+        <p><b>Aisyah</b></p>
+        <p>Putri dari Bapak XXX & Ibu XXX</p>
+    </div>
+</section>
+
+<!-- ACARA -->
+<section class="section" id="acara">
+    <div class="card">
+        <h2>Detail Acara</h2>
+
+        <div class="tabs">
+            <button onclick="showTab('akad')">Akad</button>
+            <button onclick="showTab('resepsi')">Resepsi</button>
+        </div>
+
+        <div id="akad" class="tab-content">
+            <p>📅 10 Januari 2026</p>
+            <p>⏰ 09.00 WIB</p>
+            <p>📍 Bekasi</p>
+        </div>
+
+        <div id="resepsi" class="tab-content" style="display:none;">
+            <p>📅 10 Januari 2026</p>
+            <p>⏰ 11.00 WIB</p>
+            <p>📍 Bekasi</p>
+        </div>
+    </div>
+</section>
+
+<!-- STORY -->
+<section class="section" id="story">
+    <div class="card">
+        <h2>Love Story</h2>
+        <p>Awal bertemu...</p>
+        <p>Menjalin hubungan...</p>
+        <p>Hingga menikah ❤️</p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+    <h2>Gallery</h2>
+    <div class="slider">
+        <img src="https://i.pravatar.cc/300?img=1">
+        <img src="https://i.pravatar.cc/300?img=2">
+        <img src="https://i.pravatar.cc/300?img=3">
+        <img src="https://i.pravatar.cc/300?img=4">
+    </div>
+</section>
+
+<!-- RSVP -->
+<section class="section" id="rsvp">
+    <div class="card">
+        <h2>Konfirmasi Kehadiran</h2>
+
+        <div class="status">
+            <button class="hadir">Hadir</button>
+            <button class="tidak">Tidak Hadir</button>
+            <button class="ragu">Ragu</button>
+        </div>
+
+        <input type="text" placeholder="Nama">
+        <textarea placeholder="Ucapan"></textarea>
+        <button>Kirim</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Terima kasih atas doa & kehadirannya</p>
+</footer>
+
+<!-- AUDIO -->
+<audio id="musik" loop>
+    <source src="musik.mp3" type="audio/mp3">
+</audio>
+
+<script>
+// COUNTDOWN
+var target = new Date("Jan 10, 2026 09:00:00").getTime();
+
+setInterval(function(){
+    var now = new Date().getTime();
+    var jarak = target - now;
+
+    document.getElementById("hari").innerHTML = Math.floor(jarak/(1000*60*60*24));
+    document.getElementById("jam").innerHTML = Math.floor((jarak%(1000*60*60*24))/(1000*60*60));
+    document.getElementById("menit").innerHTML = Math.floor((jarak%(1000*60*60))/(1000*60));
+    document.getElementById("detik").innerHTML = Math.floor((jarak%(1000*60))/1000);
+},1000);
+
+// TAB
+function showTab(tab){
+    document.getElementById("akad").style.display="none";
+    document.getElementById("resepsi").style.display="none";
+    document.getElementById(tab).style.display="block";
+}
+
+// BUKA UNDANGAN + MUSIK
+function buka(){
+    document.getElementById("musik").play();
+    alert("Undangan Dibuka 🎉");
+}
+
+// TOGGLE MUSIK
+function toggleMusic(){
+    var musik = document.getElementById("musik");
+    if(musik.paused){
+        musik.play();
+    } else {
+        musik.pause();
+    }
+}
+</script>
+
+</body>
+</html>
